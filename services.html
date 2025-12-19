@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        .labotray_heder {
+            height: 120px;
+            width: 1275px;
+            background-color: rgb(255, 255, 255);
+            display: flex;
+            position: fixed;
+            z-index: 10;
+            margin-top: -10px;
+            margin-left: -5px;
+        }
+
+        .labotray_heder_flex {
+            display: flex;
+            gap: 30px;
+
+            img {
+                height: 100px;
+                margin-top: 10px;
+                margin-left: 30px;
+            }
+
+            a {
+
+                color: rgba(0, 0, 0, 0.61);
+                font-family: 'Montserrat';
+                font-weight: 600;
+                text-decoration: none;
+                font-size: 20px;
+
+
+            }
+        }
+
+        .home_section {
+            display: flex;
+            gap: 30px;
+            margin-left: 390px;
+            margin-top: 55px;
+        }
+
+        .image_part_of_about {
+            img {
+                height: 396px;
+                width: 1285px;
+                margin-top: 10px;
+                margin-left: -10px;
+            }
+
+            h1 {
+                margin-top: -200px;
+                text-align: center;
+                color: white;
+                font-size: 42px;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                font-weight: 700;
+            }
+        }
+
+        .text_of_aboutus {
+            height: 900px;
+            width: 1285px;
+            background-color: #ffffff;
+            margin-top: 90px;
+            margin-left: -10px;
+
+        }
+
+
+        .blue_box_short {
+            display: flex;
+            gap: 10px;
+            margin-top: 200px;
+            margin-left: 580px;
+
+
+            h2 {
+                height: 9px;
+                width: 80px;
+                background-color: #28A4E4;
+                border-radius: 20px;
+            }
+
+            h3 {
+                height: 9px;
+                width: 20px;
+                border-radius: 50px;
+                background-color: #28A4E4;
+            }
+        }
+
+        .flex_tage {
+            margin-top: -30px;
+            font-size: 25px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            text-align: center;
+
+        }
+
+        .color_chang {
+            color: #28A4E4;
+        }
+
+        .image_or_text {
+            display: flex;
+            gap: 20px;
+            margin-top: 100px;
+            margin-left: 50px;
+        }
+
+        .text_div {
+            height: 450px;
+            width: 390px;
+            background-color: #ffffff;
+
+            img {
+                margin-top: 40px;
+                margin-left: 30px;
+            }
+
+            h1 {
+                font-size: 80px;
+                font-family: 'Montserrat';
+                font-weight: 400;
+                margin-left: 30px;
+            }
+
+            h2 {
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                margin-left: 30px;
+                font-weight: 100;
+                margin-bottom: 30px;
+            }
+
+            p {
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                font-weight: 100;
+                margin-top: -10px;
+                color: rgb(137, 137, 137);
+                font-size: 14px;
+                line-height: 27px;
+                padding-left: 30px;
+
+            }
+
+        }
+
+        .image_uper_text {
+            margin-top: 350px;
+
+            img {
+                height: 700px;
+                width: 1285px;
+                margin-left: -10px;
+            }
+        }
+
+        .imgageuperbox {
+            margin-top: -800px;
+            color: white;
+
+            h1 {
+                text-align: center;
+                margin-top: -1px;
+                font-size: 40px;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+            }
+        }
+
+        .box_white_in_slyde {
+            height: 300px;
+            width: 1000px;
+            background-color: #e6e6e6;
+            z-index: 2;
+            position: relative;
+            margin: 100px auto;
+
+            p {
+                text-align: center;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                font-weight: 100;
+                color: rgb(164, 164, 164);
+                font-size: 18px;
+                line-height: 27px;
+                padding-top: 40px;
+            }
+
+            h4 {
+                color: rgb(137, 137, 137);
+                margin-left: 450px;
+                margin-top: 37px;
+                font-size: 20px;
+            }
+
+            h3 {
+                color: rgb(137, 137, 137);
+                margin-left: 460px;
+                margin-top: -10px;
+                font-size: 20px;
+            }
+        }
+
+        .box_whit_in_boxes {
+            height: 900px;
+            width: 1285px;
+            margin-left: -10px;
+            background-color: #ffffff;
+        }
+
+        .flex_tage2 {
+            margin-left: 10px;
+            margin-top: -30px;
+            font-size: 25px;
+            text-align: center;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+        }
+
+        .flex_boxes_in_dolerr {
+            margin-left: 50px;
+            display: flex;
+            margin-top: 150px;
+        }
+
+        .ferst_box_of_doler {
+            border: 0.6px solid gray;
+            height: 500px;
+            width: 300px;
+            background-color: #ffffff;
+            transition: 1s;
+
+            h3 {
+                color: red;
+                margin-left: 30px;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+            }
+
+            h1 {
+                margin-left: 30px;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                font-weight: 800;
+
+            }
+
+            h5 {
+                font-size: 17px;
+                margin-left: 30px;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                color: #797979;
+                margin-top: -10px;
+
+            }
+
+            hr {
+                border: 1px dashed rgba(177, 177, 177, 0.693);
+                width: 250px;
+                margin-top: 40px;
+                margin-bottom: 50px;
+            }
+
+            p {
+                margin-left: 30px;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                margin-top: 20px;
+                color: #6a6a6a;
+            }
+
+            i {
+                color: blue;
+            }
+
+            button {
+                border: 0.5px solid grey;
+                height: 50px;
+                width: 150px;
+                background-color: white;
+                margin-top: 100px;
+                margin-left: 70px;
+                transition: 1s;
+                font-size: 15px;
+                font-weight: 100;
+                color: rgb(106, 106, 106)
+            }
+
+            button:hover {
+                background-color: rgba(23, 23, 223, 0.78);
+                color: white;
+            }
+        }
+
+        .ferst_box_of_doler:hover {
+            background-color: rgba(212, 212, 212, 0.523);
+        }
+
+        .ferst_box_of_doler2 {
+            border: 0.6px solid gray;
+            height: 500px;
+            width: 300px;
+            background-color: #ffffff;
+            transition: 1s;
+
+            h3 {
+                color: red;
+                margin-left: 30px;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+            }
+
+            h1 {
+                margin-left: 30px;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                font-weight: 800;
+
+            }
+
+            h5 {
+                font-size: 17px;
+                margin-left: 30px;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                color: #797979;
+                margin-top: -10px;
+
+            }
+
+            hr {
+                border: 1px dashed rgba(177, 177, 177, 0.693);
+                width: 250px;
+                margin-top: 40px;
+                margin-bottom: 50px;
+            }
+
+            p {
+                margin-left: 30px;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                margin-top: 20px;
+                color: #6a6a6a;
+            }
+
+            i {
+                color: blue;
+            }
+
+            button {
+                border: 0.5px solid grey;
+                height: 50px;
+                width: 150px;
+                background-color: white;
+                margin-top: 60px;
+                margin-left: 70px;
+                transition: 1s;
+                font-size: 15px;
+                font-weight: 100;
+                color: rgb(106, 106, 106)
+            }
+
+            button:hover {
+                background-color: rgba(23, 23, 223, 0.78);
+                color: white;
+            }
+        }
+
+        .ferst_box_of_doler2:hover {
+            background-color: rgba(212, 212, 212, 0.523);
+        }
+
+        .ferst_box_of_doler3 {
+            border: 0.6px solid gray;
+            height: 500px;
+            width: 300px;
+            background-color: #ffffff;
+            transition: 1s;
+
+            h3 {
+                color: red;
+                margin-left: 30px;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+            }
+
+            h1 {
+                margin-left: 30px;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                font-weight: 800;
+
+            }
+
+            h5 {
+                font-size: 17px;
+                margin-left: 30px;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                color: #797979;
+                margin-top: -10px;
+
+            }
+
+            hr {
+                border: 1px dashed rgba(177, 177, 177, 0.693);
+                width: 250px;
+                margin-top: 40px;
+                margin-bottom: 50px;
+            }
+
+            p {
+                margin-left: 30px;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                margin-top: 20px;
+                color: #6a6a6a;
+            }
+
+            i {
+                color: blue;
+            }
+
+            button {
+                border: 0.5px solid grey;
+                height: 50px;
+                width: 150px;
+                background-color: white;
+                margin-top: 60px;
+                margin-left: 70px;
+                transition: 1s;
+                font-size: 15px;
+                font-weight: 100;
+                color: rgb(106, 106, 106)
+            }
+
+            button:hover {
+                background-color: rgba(23, 23, 223, 0.78);
+                color: white;
+            }
+        }
+
+        .ferst_box_of_doler3:hover {
+            background-color: rgba(212, 212, 212, 0.523);
+        }
+
+        .ferst_box_of_doler4 {
+            border: 0.6px solid gray;
+            height: 500px;
+            width: 300px;
+            background-color: #ffffff;
+            transition: 1s;
+
+            h3 {
+                color: red;
+                margin-left: 30px;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+            }
+
+            h1 {
+                margin-left: 30px;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                font-weight: 800;
+
+            }
+
+            h5 {
+                font-size: 17px;
+                margin-left: 30px;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                color: #797979;
+                margin-top: -10px;
+
+            }
+
+            hr {
+                border: 1px dashed rgba(177, 177, 177, 0.693);
+                width: 250px;
+                margin-top: 40px;
+                margin-bottom: 50px;
+            }
+
+            p {
+                margin-left: 30px;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                margin-top: 20px;
+                color: #6a6a6a;
+            }
+
+            i {
+                color: blue;
+            }
+
+            button {
+                border: 0.5px solid grey;
+                height: 50px;
+                width: 150px;
+                background-color: white;
+                margin-top: 20px;
+                margin-left: 70px;
+                transition: 1s;
+                font-size: 15px;
+                font-weight: 100;
+                color: rgb(106, 106, 106);
+            }
+
+            button:hover {
+                background-color: rgba(23, 23, 223, 0.78);
+                color: white;
+            }
+        }
+
+        .ferst_box_of_doler4:hover {
+            background-color: rgba(212, 212, 212, 0.523);
+        }
+
+        .foter_div_or_footer {
+
+            img {
+                height: 500px;
+                width: 1270px;
+                z-index: 1;
+                position: relative;
+            }
+        }
+
+        .second_footer_row {
+            margin-top: -400px;
+            margin-left: 50px;
+            z-index: 5;
+            position: absolute;
+            color: white;
+
+            h5 {
+                font-size: 15px;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                font-weight: 100;
+            }
+
+            a {
+                color: #28A4E4;
+                font-size: 17px;
+                transition: 1s;
+                text-decoration: none;
+            }
+
+            a:hover {
+                color: yellow;
+            }
+        }
+
+        .next_class_in_footer {
+            margin-top: -430px;
+            margin-left: 450px;
+            z-index: 5;
+            position: absolute;
+            color: white;
+
+            h4 {
+                font-size: 17px;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+            }
+
+            p {
+                font-size: 15px;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                line-height: 29px;
+            }
+        }
+
+        .footer_therd_div {
+            margin-top: -430px;
+            margin-left: 750px;
+            z-index: 5;
+            position: absolute;
+            color: white;
+
+            a {
+                color: #3686FF;
+                font-size: medium;
+                text-decoration: none;
+            }
+        }
+
+        .foootr_fourt_psrt {
+            margin-top: -430px;
+            margin-left: 1000px;
+            z-index: 5;
+            position: absolute;
+            color: white;
+
+            h4 {
+                font-size: 17px;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+            }
+
+            p {
+                font-size: 15px;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                line-height: 29px;
+            }
+
+            input {
+                margin-top: 30px;
+                height: 30px;
+                width: 180px;
+                border: none;
+                outline: none;
+            }
+
+            button {
+                height: 32px;
+                width: 70px;
+                border: none;
+                background-color: rgb(20, 109, 198);
+                color: rgb(9, 9, 9);
+            }
+
+        }
+
+        hr {
+            z-index: 5;
+            position: relative;
+            margin-top: -100px;
+            color: rgb(143, 42, 42);
+        }
+
+        .last_footer {
+            color: rgb(195, 194, 194);
+            z-index: 5;
+            position: relative;
+            margin-top: 30px;
+            margin-left: 20px;
+        }
+
+        .footre_last_part {
+            color: rgb(195, 194, 194);
+            z-index: 5;
+            position: relative;
+            display: flex;
+            gap: 20px;
+            margin-left: 850px;
+            margin-top: -20px;
+
+            a {
+                color: rgb(198, 198, 198);
+                text-decoration: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="labotray_heder">
+        <header>
+            <nav>
+                <div class="labotray_heder_flex">
+                    <img src="https://themes.webdevia.com/laboratory/wp-content/uploads/2014/09/logo.png" alt="">
+                    <div class="home_section">
+                        <a href="index.html">Home</a>
+                        <a href="about_us.html">About us</a>
+                        <a href="services.html">Services</a>
+                        <a href="gallry.html">Gallery</a>
+                        <a href="blog.html">Blog</a>
+                        <a href="contact_us.html">Contact Us</a>
+                    </div>
+                </div>
+            </nav>
+        </header>
+    </div>
+    <div class="image_part_of_about">
+        <img src="https://themes.webdevia.com/laboratory/wp-content/themes/laboratory/images/titlebar-bg.jpg" alt="">
+        <h1>Services</h1>
+    </div>
+    <div class="text_of_aboutus">
+        <div class="blue_box_short">
+            <h2></h2>
+            <h3></h3>
+        </div>
+        <div class="flex_tage">
+            <h2>Provide <span class="color_chang"> Best Service</span> For You</h2>
+        </div>
+        <div class="image_or_text">
+            <img src="https://themes.webdevia.com/laboratory/wp-content/uploads/2016/04/labo-390x390.jpg" alt="">
+            <div class="text_div">
+                <img src="https://themes.webdevia.com/laboratory/wp-content/uploads/2016/02/tre.jpg" alt="">
+                <h1>01</h1>
+                <h2>Home Health</h2>
+                <p>Lorem Ipsum is simply dummy text of the printing <br> and typesetting industry. Lorem Ipsum has been
+                    <br> the industry’s standard dummy text ever since the <br> Middle Ages.
+                </p>
+            </div>
+            <img src="https://themes.webdevia.com/laboratory/wp-content/uploads/2016/05/doc-390x390.jpg" alt="">
+        </div>
+        <div class="image_or_text">
+            <div class="text_div">
+                <img src="https://themes.webdevia.com/laboratory/wp-content/uploads/2016/02/tre.jpg" alt="">
+                <h1>02</h1>
+                <h2>Acute Care</h2>
+                <p>Lorem Ipsum is simply dummy text of the printing <br> and typesetting industry. Lorem Ipsum has been
+                    <br> the industry’s standard dummy text ever since the <br> Middle Ages.
+                </p>
+            </div>
+            <img src="https://themes.webdevia.com/laboratory/wp-content/uploads/2016/06/tubes-390x390.jpeg" alt="">
+            <div class="text_div">
+                <img src="https://themes.webdevia.com/laboratory/wp-content/uploads/2016/02/tre.jpg" alt="">
+                <h1>03</h1>
+                <h2>Skilled worker</h2>
+                <p>Lorem Ipsum is simply dummy text of the printing <br> and typesetting industry. Lorem Ipsum has been
+                    <br> the industry’s standard dummy text ever since the <br> Middle Ages.
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="image_uper_text">
+        <img src="https://themes.webdevia.com/laboratory/wp-content/uploads/2014/09/slider.jpg?id=1944" alt="">
+        <div class="imgageuperbox">
+            <div class="blue_box_short">
+                <h2></h2>
+                <h3></h3>
+            </div>
+            <h1>what client say about us</h1>
+            <div class="box_white_in_slyde">
+                <p> Lorem ipsum edit button to change this text. Lorem ipsum dolor sit amet, consectetur adipiscing
+                    elit.<br> Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo. Lorem ipsum edit
+                    button to change <br>this text. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit
+                    tellus, luctus nec ullamcorper<br> mattis, pulvinar dapibus leo. </p>
+                <h4>Alan Valdokh </h4>
+                <h3>Developer</h3>
+            </div>
+        </div>
+    </div>
+    <div class="box_whit_in_boxes">
+        <div class="blue_box_short">
+            <h2></h2>
+            <h3></h3>
+        </div>
+        <div class="flex_tage2">
+            <h2>Start <span class="color_chang">Your Business</span> With our <br>Pricing & Plan</h2>
+        </div>
+        <div class="flex_boxes_in_dolerr">
+            <div class="ferst_box_of_doler">
+                <h3>BASIC</h3>
+                <h1>$17/Month</h1>
+                <h5>An awesome description</h5>
+                <hr>
+                <p><i class="fa-solid fa-check"></i> 1 User</p>
+                <p><i class="fa-solid fa-check"></i> 1 Dashbord</p>
+                <p><i class="fa-solid fa-check"></i> 5 Projects</p>
+                <button>Buy Now <i class="fa-solid fa-arrow-right"></i></button>
+
+            </div>
+            <div class="ferst_box_of_doler2">
+                <h3>BUSINESS</h3>
+                <h1>$53/Month</h1>
+                <h5>An awesome description</h5>
+                <hr>
+                <p><i class="fa-solid fa-check"></i> 3 User</p>
+                <p><i class="fa-solid fa-check"></i> Unlimited Dashboards</p>
+                <p><i class="fa-solid fa-check"></i> 10 Projects</p>
+                <p><i class="fa-solid fa-check"></i> Custom CSS</p>
+                <button>Buy Now <i class="fa-solid fa-arrow-right"></i></button>
+
+            </div>
+            <div class="ferst_box_of_doler3">
+                <h3>PREMIUM</h3>
+                <h1>$76/Month</h1>
+                <h5>An awesome description</h5>
+                <hr>
+                <p><i class="fa-solid fa-check"></i> 20 User</p>
+                <p><i class="fa-solid fa-check"></i> Unlimited Dashboards</p>
+                <p><i class="fa-solid fa-check"></i> 50 Projects</p>
+                <p><i class="fa-solid fa-check"></i> Custom CSS</p>
+                <button>Buy Now <i class="fa-solid fa-arrow-right"></i></button>
+
+            </div>
+            <div class="ferst_box_of_doler4">
+                <h3>UlTIMATE</h3>
+                <h1>$99/Month</h1>
+                <h5>An awesome description</h5>
+                <hr>
+                <p><i class="fa-solid fa-check"></i> 50 User</p>
+                <p><i class="fa-solid fa-check"></i> Unlimited Dashbord</p>
+                <p><i class="fa-solid fa-check"></i> 80 Projects</p>
+                <p><i class="fa-solid fa-check"></i> Custom CSS</p>
+                <p><i class="fa-solid fa-check"></i> Custom Domain</p>
+                <button>Buy Now <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="main_footer">
+            <div class="foter_div_or_footer">
+                <img src="	https://themes.webdevia.com/laboratory/wp-content/uploads/2014/09/Footer.jpg" alt="">
+            </div>
+            <div class="second_footer_row">
+                <img src="https://themes.webdevia.com/laboratory/wp-content/uploads/2016/08/logo.png" alt="">
+                <h5>Leverage agile frameworks to provide a robust <br> synopsis for high level overviews. Iterative
+                    <br>approaches to corporate strategy foster <br> collaborative thinking to further the overall
+                    <br>value
+                    proposition.
+                </h5>
+                <a href="#">Get in tuch <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="next_class_in_footer">
+                <h4>Business Hours</h4><br>
+                <p>Opining Days : <br>
+                    Monday – Friday : 9am to 20 pm <br>
+                    Saturday : 9am to 17 pm <br><br>
+                    Vacations : <br>
+                    All Sunday Days <br>
+                    All Official Holidays</p>
+            </div>
+            <div class="footer_therd_div">
+                <h4>PRACTICE AREAS</h4>
+                <a href="#"><i class="fa-solid fa-arrow-right"></i>Our Services</a><br><br>
+                <a href="#"><i class="fa-solid fa-arrow-right"></i>Online Results</a><br><br>
+                <a href="#"><i class="fa-solid fa-arrow-right"></i>Our Services</a><br><br>
+                <a href="#"><i class="fa-solid fa-arrow-right"></i>Ou Store</a><br><br>
+                <a href="#"><i class="fa-solid fa-arrow-right"></i>Test diagnostic</a><br><br>
+                <a href="#"><i class="fa-solid fa-arrow-right"></i>Shoplifting</a><br><br>
+            </div>
+            <div class="foootr_fourt_psrt">
+                <h4>Newsletter</h4>
+                <p>Don’t miss to subscribe to our <br> news feeds, kindly fill the form <br> below.</p>
+                <input type="text" placeholder="EMAIL ADDRESS"><button>join now</button>
+            </div>
+            <hr>
+            <div class="last_footer">
+                © 2025 Laboratory All rights reserved.
+            </div>
+            <div class="footre_last_part">
+                <a href="contact_us.html">Contact us </a> |
+                <a href="about_us.html"> About us </a>|
+                <a href="index.html"> Home </a>|
+                <a href="blog.html"> Blog</a>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>
